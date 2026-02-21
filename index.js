@@ -4,10 +4,10 @@ const cors = require('cors');
 const Jwt = require('jsonwebtoken');
 const path = require('path');
 
-require('./db/config');
-const User = require('./db/register');
-const Contact = require('./db/contact');
-const Booking = require('./db/booking');
+require('./Db/config');
+const User = require('./Db/register');
+const Contact = require('./Db/contact');
+const Booking = require('./Db/booking');
 require('dotenv').config();
 const app = express();
 const jwtKey = 'stadium';
