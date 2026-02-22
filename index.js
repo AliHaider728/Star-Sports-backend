@@ -8,6 +8,7 @@ require('./Db/config');
 const User = require('./Db/register');
 const Contact = require('./Db/contact');
 const Booking = require('./Db/booking');
+
 require('dotenv').config();
 const app = express();
 const jwtKey = 'stadium';
